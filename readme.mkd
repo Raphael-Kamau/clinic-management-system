@@ -1,0 +1,62 @@
+## 🏥 Clinic Booking System – Database Project
+
+### 📌 Overview
+
+## This project implements a **relational database** for a Clinic Booking System using **MySQL**. It manages patients, doctors, appointments, prescriptions, medical records, and doctor schedules—enabling efficient clinic operations and data integrity.
+
+### 🎯 Objectives
+
+- Design a normalized relational schema for a real-world clinic use case.
+- Implement proper constraints: `PRIMARY KEY`, `FOREIGN KEY`, `NOT NULL`, `UNIQUE`.
+- Model relationships: One-to-One, One-to-Many.
+
+---
+
+### 🗂️ Schema Summary
+
+| Table             | Description                                      |
+| ----------------- | ------------------------------------------------ |
+| `Patients`        | Stores patient details                           |
+| `Doctors`         | Stores doctor profiles and contact info          |
+| `Appointments`    | Links patients and doctors with scheduled visits |
+| `Prescriptions`   | Medication details linked to appointments        |
+| `MedicalRecords`  | Patient health history and treatment notes       |
+| `DoctorSchedules` | Tracks doctor availability for booking           |
+
+---
+
+### 🔗 Relationships
+
+- **One-to-Many**:
+  - A doctor can have many appointments.
+  - A patient can have many appointments and medical records.
+- **One-to-One**:
+  - Each appointment can have one prescription.
+- **Constraints**:
+  - `FOREIGN KEY` ensures referential integrity.
+  - `UNIQUE` prevents duplicate contact info and schedule slots.
+
+---
+
+### ⚙️ Setup Instructions
+
+1. Open your MySQL client or admin tool (e.g., MySQL Workbench).
+2. Run the provided `.sql` file to create the database and tables:
+   ```sql
+   SOURCE path/to/ClinicBookingSystem.sql;
+   ```
+3. Verify schema creation:
+   ```sql
+   SHOW DATABASES;
+   USE ClinicBookingSystem;
+   SHOW TABLES;
+   ```
+
+---
+
+### 📁 Deliverables
+
+- `.sql`: Contains all `CREATE DATABASE`, `CREATE TABLE`, and constraint definitions.
+- `README.md`: Project overview, schema explanation, and setup guide.
+
+---
